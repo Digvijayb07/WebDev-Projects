@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body{
+            background-color: rgb(237, 229, 229);
+        }
+        .card {
+            display: flex;
+            border: 2px solid black;
+            width: 900px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .img img {
+            width: 200px;
+            display: flex;
+            width: 200px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .txt h1 {
+            padding: 0px 0;
+
+        }
+
+        .img {
+            position: relative;
+        }
+
+        .caps {
+            background-color: black;
+            filter: opacity(0.8);
+            border: 1px solid black;
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            width: 40px;
+            border-radius: 5px;
+
+            z-index: 2;
+        }
+        .caps p{
+            font-size: small;
+            color: white;
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+      
+    </style>
+</head>
+
+<body>
+    <div class="cont">
+        <div class="card">
+            <div class="img"><img
+                    src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACwWOixJVrKLFindK92kYMgTcQbw">
+                <div class="caps">
+                    <p>28:50</p>
+                </div>
+            </div>
+            <div class="txt">
+                <h1>Introduction to Backend | Sigma Web Dev video #2</h1>
+                <p>CodeWithHarry . 727K views . 2 Months ago</p>
+            </div>
+        </div>
+    </div>
+    <script src="card.js"></script>
+</body>
+
+</html>
